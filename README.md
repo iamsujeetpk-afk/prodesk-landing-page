@@ -6,7 +6,7 @@ A responsive landing page built for the Prodesk IT Digital Marketing Wing using 
 - **Live URL:** https://harmonious-brigadeiros-e306b3.netlify.app/
 
 ## Screenshot
-![screenshot.jpg](screenshot.jpg)
+![Prodesk IT Landing Page Screenshot](Prodesk%20IT%20Landing%20Page%20Screenshot.jpeg)
 
 ## Features Implemented
 - **Responsive Navbar:** Flexbox layout with brand logo on the left, navigation links on the right, sticky positioning, frosted-glass effect, and mobile hamburger menu.
